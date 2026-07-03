@@ -1,0 +1,4 @@
+[submodule "src/painlessMesh"]
+	path = src/painlessMesh
+	url = https://gitlab.com/painlessMesh/painlessMesh.git
+	branch = tags/1.5.7

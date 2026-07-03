@@ -1,0 +1,7 @@
+{
+  "ap": [
+    {"ssid": "mesh-1234", "bssid": "aa:bb:cc:dd:ee:01", "rssi": -45, "channel": 6, "encryption": 4},
+    {"ssid": "mesh-5678", "bssid": "aa:bb:cc:dd:ee:02", "rssi": -67, "channel": 1, "encryption": 4},
+    {"ssid": "office-wifi", "bssid": "aa:bb:cc:dd:ee:03", "rssi": -80, "channel": 11, "encryption": 3}
+  ]
+}

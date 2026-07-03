@@ -1,0 +1,8 @@
+{
+  "library_version": "0.1.0",
+  "upstream": {
+    "repository": "https://gitlab.com/painlessMesh/painlessMesh.git",
+    "tag": "v1.5.7",
+    "commit": "79504fc152abca49751d44dd328f6dc68365f5b9"
+  }
+}
